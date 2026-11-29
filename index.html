@@ -105,6 +105,13 @@ nav a:hover{color:var(--ink);background:var(--card)}
 .lnk{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:14px;color:var(--gold2)}
 .lnk:hover{border-color:var(--gold)}
 .loc{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;align-items:center;margin-block-start:28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.demo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;margin-block-start:28px;background:var(--card);border:1px solid var(--gold);border-radius:14px;padding:24px 26px}
+.demo .k{display:block;font:700 13px var(--fb);color:var(--gold);margin-block-end:4px}
+.demo h3{margin:0 0 8px}.demo p{color:var(--mute);font-size:15px;margin:0}
+.demo .demo-ar{margin-block-start:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.demo .pill{font:700 12px var(--fb);padding:3px 10px;border-radius:999px;border:1px solid var(--gold);color:var(--gold2)}
+.demo .btns{display:flex;flex-direction:column;gap:10px;margin:0}
+@media (max-width:760px){.demo{grid-template-columns:minmax(0,1fr)}}
 .loc svg{width:52px;height:52px}.loc .k{display:block;font:700 13px var(--fb);color:var(--gold);margin-block-end:4px}
 
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-block-start:36px}
@@ -281,6 +288,18 @@ footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;text-align:ce
     <h2 data-i="dev_t"></h2>
     <p class="lead" data-i="dev_p"></p>
     <div class="cards" id="cards"></div>
+    <div class="demo">
+      <div class="demo-t">
+        <span class="k" data-i="demo_k"></span>
+        <h3 data-i="demo_t"></h3>
+        <p data-i="demo_p"></p>
+        <p class="demo-ar"><span class="pill" data-i="demo_soon"></span><span data-i="demo_ar"></span></p>
+      </div>
+      <div class="btns">
+        <a class="btn g" href="https://demo.tarekabdelhamid.com" target="_blank" rel="noopener" data-i="demo_open"></a>
+        <a class="btn o" id="demo_wa" href="https://wa.me/595981395000" target="_blank" rel="noopener" data-i="demo_ask"></a>
+      </div>
+    </div>
     <div class="loc"><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23" fill="#2b2e34" stroke="#c9a24a" stroke-width="2.5"/><path d="M26 12l3.2 8.8L38 24l-8.8 3.2L26 36l-3.2-8.8L14 24l8.8-3.2z" fill="#e6c878"/><circle cx="37" cy="36" r="2.6" fill="#fff"/><circle cx="16" cy="14" r="2" fill="#fff"/></svg><div><span class="k" data-i="ai_k"></span><p data-i="ai_t"></p></div></div>
   </div>
 </section>
@@ -335,7 +354,7 @@ dev_t:"Programación",dev_p:"Empecé a programar para resolver problemas reales 
 cards:[["AHLAN","Sistema de gestión multiempresa cliente-servidor, en la nube: facturación, cobros, cheques, pagarés y compras.",["Servidor + escritorio","Multiusuario","Nube"]],["Ñemo","Sistema de facturación a medida que reemplazó a un sistema heredado en DOS, con datos de varias empresas.",["Multiempresa","Facturación","Migración"]],["Herramientas web","Aplicaciones de un solo archivo: pagarés imprimibles, control de pagos semanales y un gestor de traducciones.",["HTML","Sin instalación","Impresión A4"]]],
 loc_k:"Localización de software",loc_t:"Arabización de la interfaz de usuario del software «Agenda Administrativa», del Programa de las Naciones Unidas para el Desarrollo (PNUD), para el Gobierno de Libia · 2018",
 ai_k:"Nueva habilidad: inteligencia artificial",ai_t:"Me apasiona la IA y la incorporo con buen criterio a mi trabajo: la uso para programar, revisar y documentar, pero la última palabra (y la firma) siempre es mía.",
-about_t:"Formación y trayectoria",now:"Hoy",
+demo_k:"Demostración en línea",demo_t:"Probá AHLAN",demo_p:"Una versión de demostración, con datos ficticios, que podés abrir desde la computadora o el teléfono. AHLAN se adapta a las necesidades de cada empresa: módulos, informes y forma de trabajo.",demo_soon:"Próximamente",demo_ar:"Interfaz de usuario en árabe",demo_open:"Abrir la demostración",demo_ask:"Pedir acceso por WhatsApp",demo_msg:"Hola Tarek, me interesa probar la demostración de AHLAN.",about_t:"Formación y trayectoria",now:"Hoy",
 tl:[["1989","Licenciatura en Administración de Empresas","Universidad Saint-Joseph, Beirut"],["1994","Me radico en Paraguay",""],["1997 – 2022","Gerente de Osman Trading","Distribución de productos de consumo masivo"],["2003 – 2013","Diseño de un sistema de gestión multiusuario en Osman Trading","Diseño funcional y lógica, junto a un analista programador (Delphi); en uso hasta su reemplazo por SAP"],["2013","«El invierno de Gunter» en árabe","Dar Al-Farabi, Beirut"],["2018","«Yo el Supremo» en árabe","Centro Cultural de la República El Cabildo, Asunción"],["2018","Arabización del software «Agenda Administrativa»","PNUD · Gobierno de Libia"],["*","Traductor Público Matriculado · Mat. N° 1173","Y desarrollo de software a medida"]],
 ct_t:"Contacto",ct_p:"Escribime por WhatsApp o por correo para consultas y presupuestos.",ct_mail:"Correo",ct_addr:"Dirección",ct_map:"Ver en el mapa →",
 foot:"© 2026 Tarek Abdel Hamid · Asunción, Paraguay"},
@@ -358,7 +377,7 @@ dev_t:"البرمجة",dev_p:"بدأت البرمجة لحلّ مشكلات حق
 cards:[["AHLAN","نظام إدارة متعدد الشركات بخادم وعملاء، على السحابة: الفوترة والتحصيل والشيكات والسندات الإذنية والمشتريات.",["خادم + سطح المكتب","متعدد المستخدمين","سحابة"]],["Ñemo","نظام فوترة مخصّص حلّ محلّ نظام قديم يعمل على DOS، ببيانات عدة شركات.",["متعدد الشركات","فوترة","ترحيل البيانات"]],["أدوات الويب","تطبيقات في ملف واحد: سندات إذنية للطباعة، ومتابعة الدفعات الأسبوعية، ومدير للترجمات.",["HTML","دون تثبيت","طباعة A4"]]],
 loc_k:"تعريب البرمجيات",loc_t:"تعريب واجهة المستخدم لبرنامج «Agenda Administrativa» (الأجندة الإدارية) التابع لبرنامج الأمم المتحدة الإنمائي، لصالح الحكومة الليبية · 2018",
 ai_k:"مهارة جديدة: الذكاء الاصطناعي",ai_t:"أهتم بالذكاء الاصطناعي وأدمجه في عملي بحكمة: أستخدمه في البرمجة والمراجعة والتوثيق، لكن الكلمة الأخيرة — والتوقيع — تبقى لي دائمًا.",
-about_t:"المؤهلات والمسيرة",now:"اليوم",
+demo_k:"عرض تجريبي على الإنترنت",demo_t:"جرّب AHLAN",demo_p:"نسخة تجريبية ببيانات وهمية، يمكنك فتحها من الحاسوب أو الهاتف. يتكيّف AHLAN مع احتياجات كل شركة: الوحدات والتقارير وطريقة العمل.",demo_soon:"قريبًا",demo_ar:"واجهة المستخدم باللغة العربية",demo_open:"افتح النسخة التجريبية",demo_ask:"اطلب الدخول عبر واتساب",demo_msg:"مرحبًا طارق، أودّ تجربة النسخة التجريبية من AHLAN.",about_t:"المؤهلات والمسيرة",now:"اليوم",
 tl:[["1989","إجازة في إدارة الأعمال","جامعة القديس يوسف، بيروت"],["1994","الاستقرار في الباراغواي",""],["1997 – 2022","مدير شركة Osman Trading","توزيع السلع الاستهلاكية"],["2003 – 2013","تصميم نظام إدارة متعدد المستخدمين في Osman Trading","التصميم الوظيفي والمنطق، بالتعاون مع محلل مبرمج (Delphi)؛ استُخدم حتى استبداله بنظام SAP"],["2013","صدور «شتاء غونتر» بالعربية","دار الفارابي، بيروت"],["2018","صدور «أنا الأعلى» بالعربية","المركز الثقافي للجمهورية «إل كابيلدو»، أسونسيون"],["2018","تعريب برنامج «Agenda Administrativa»","برنامج الأمم المتحدة الإنمائي · الحكومة الليبية"],["*","مترجم عام محلَّف · رقم القيد 1173","وتطوير برمجيات حسب الطلب"]],
 ct_t:"اتصل بي",ct_p:"راسلني عبر واتساب أو البريد الإلكتروني للاستفسارات وطلبات الأسعار.",ct_mail:"البريد الإلكتروني",ct_addr:"العنوان",ct_map:"عرض على الخريطة ←",
 foot:"© 2026 طارق عبد الحميد · أسونسيون، الباراغواي"},
@@ -381,7 +400,7 @@ dev_t:"Software",dev_p:"I started programming to solve real problems in the comp
 cards:[["AHLAN","Multi-company client-server management system in the cloud: invoicing, collections, cheques, promissory notes and purchasing.",["Server + desktop","Multi-user","Cloud"]],["Ñemo","Custom invoicing system that replaced a legacy DOS system, holding data for several companies.",["Multi-company","Invoicing","Migration"]],["Web tools","Single-file apps: printable promissory notes, weekly payment tracking and a translation manager.",["HTML","No install","A4 printing"]]],
 loc_k:"Software localization",loc_t:"Arabization of the user interface of the «Agenda Administrativa» software, for the United Nations Development Programme (UNDP), on behalf of the Government of Libya · 2018",
 ai_k:"New skill: artificial intelligence",ai_t:"I'm keen on AI and bring it into my work with good judgment: I use it to program, review and document, but the final word (and the signature) is always mine.",
-about_t:"Education and background",now:"Today",
+demo_k:"Online demo",demo_t:"Try AHLAN",demo_p:"A demo version with sample data that you can open from your computer or phone. AHLAN adapts to each company's needs: modules, reports and way of working.",demo_soon:"Coming soon",demo_ar:"Arabic user interface",demo_open:"Open the demo",demo_ask:"Request access on WhatsApp",demo_msg:"Hello Tarek, I would like to try the AHLAN demo.",about_t:"Education and background",now:"Today",
 tl:[["1989","Bachelor's in Business Administration","Saint Joseph University, Beirut"],["1994","Settled in Paraguay",""],["1997 – 2022","Manager at Osman Trading","Consumer goods distribution"],["2003 – 2013","Design of a multi-user management system at Osman Trading","Functional design and logic, together with a programmer analyst (Delphi); in use until replaced by SAP"],["2013","«El invierno de Gunter» in Arabic","Dar Al-Farabi, Beirut"],["2018","«Yo el Supremo» in Arabic","Centro Cultural de la República El Cabildo, Asunción"],["2018","Arabization of the «Agenda Administrativa» software","UNDP · Government of Libya"],["*","Certified Public Translator · Reg. No. 1173","And custom software development"]],
 ct_t:"Contact",ct_p:"Write to me on WhatsApp or by email for enquiries and quotes.",ct_mail:"Email",ct_addr:"Address",ct_map:"View on map →",
 foot:"© 2026 Tarek Abdel Hamid · Asunción, Paraguay"},
@@ -404,7 +423,7 @@ dev_t:"Programmation",dev_p:"J'ai commencé à programmer pour résoudre de vrai
 cards:[["AHLAN","Système de gestion multi-entreprises client-serveur, dans le cloud : facturation, encaissements, chèques, billets à ordre et achats.",["Serveur + bureau","Multi-utilisateur","Cloud"]],["Ñemo","Système de facturation sur mesure qui a remplacé un ancien système sous DOS, avec les données de plusieurs entreprises.",["Multi-entreprises","Facturation","Migration"]],["Outils web","Applications en un seul fichier : billets à ordre imprimables, suivi des paiements hebdomadaires et gestionnaire de traductions.",["HTML","Sans installation","Impression A4"]]],
 loc_k:"Localisation de logiciel",loc_t:"Arabisation de l'interface utilisateur du logiciel «Agenda Administrativa» du Programme des Nations Unies pour le développement (PNUD), pour le gouvernement libyen · 2018",
 ai_k:"Nouvelle compétence : intelligence artificielle",ai_t:"Passionné par l'IA, je l'intègre à mon travail avec discernement : je m'en sers pour programmer, relire et documenter, mais le dernier mot (et la signature) me revient toujours.",
-about_t:"Formation et parcours",now:"Aujourd'hui",
+demo_k:"Démonstration en ligne",demo_t:"Essayez AHLAN",demo_p:"Une version de démonstration, avec des données fictives, à ouvrir depuis un ordinateur ou un téléphone. AHLAN s'adapte aux besoins de chaque entreprise : modules, rapports et façon de travailler.",demo_soon:"Bientôt",demo_ar:"Interface utilisateur en arabe",demo_open:"Ouvrir la démo",demo_ask:"Demander l'accès sur WhatsApp",demo_msg:"Bonjour Tarek, j'aimerais essayer la démo d'AHLAN.",about_t:"Formation et parcours",now:"Aujourd'hui",
 tl:[["1989","Licence en administration des affaires","Université Saint-Joseph, Beyrouth"],["1994","Installation au Paraguay",""],["1997 – 2022","Directeur d'Osman Trading","Distribution de produits de grande consommation"],["2003 – 2013","Conception d'un système de gestion multi-utilisateur chez Osman Trading","Conception fonctionnelle et logique, avec un analyste-programmeur (Delphi) ; utilisé jusqu'à son remplacement par SAP"],["2013","«El invierno de Gunter» en arabe","Dar Al-Farabi, Beyrouth"],["2018","«Yo el Supremo» en arabe","Centro Cultural de la República El Cabildo, Asunción"],["2018","Arabisation du logiciel «Agenda Administrativa»","PNUD · Gouvernement libyen"],["*","Traducteur public assermenté · Matricule n° 1173","Et développement de logiciels sur mesure"]],
 ct_t:"Contact",ct_p:"Écrivez-moi sur WhatsApp ou par e-mail pour vos questions et devis.",ct_mail:"E-mail",ct_addr:"Adresse",ct_map:"Voir sur la carte →",
 foot:"© 2026 Tarek Abdel Hamid · Asunción, Paraguay"}
@@ -426,6 +445,7 @@ function setLang(l){
     +'<div class="binfo"><h3>'+esc(b.es)+'</h3><div class="bar2" lang="ar">'+esc(b.ar)+'</div><div class="au">'+esc(b.au)+'</div>'
     +'<p class="ed">'+esc(x.ed)+'</p>'+(x.meta?'<p class="meta">'+esc(x.meta)+'</p>':'')+'<p class="bn">'+esc(x.n)+'</p>'
     +'<div class="lnks">'+x.l.map((t,j)=>'<a class="lnk" href="'+esc(b.urls[j])+'" target="_blank" rel="noopener">'+esc(t)+'</a>').join("")+'</div></div></article>'}).join("");
+  $("demo_wa").href="https://wa.me/595981395000?text="+encodeURIComponent(d.demo_msg);
   $("cards").innerHTML=d.cards.map((c,i)=>'<article class="card">'+icons[i]+"<h3>"+esc(c[0])+"</h3><p>"+esc(c[1])+'</p><div class="tags">'+c[2].map(t=>"<span>"+esc(t)+"</span>").join("")+"</div></article>").join("");
   $("tl").innerHTML=d.tl.map(r=>'<li><span class="y" dir="ltr">'+esc(r[0]==="*"?d.now:r[0])+'</span><span class="t">'+esc(r[1])+(r[2]?"<small>"+esc(r[2])+"</small>":"")+"</span></li>").join("");
   document.querySelectorAll(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
